@@ -62,5 +62,25 @@ The goal is to transform raw retail data into actionable business insights and r
               Recommendation
                         |
                         ↓
+
+<img width="1392" height="757" alt="image" src="https://github.com/user-attachments/assets/ec8a493b-c4b1-4b67-937f-5052a9311d8c" />
+
+<img width="1420" height="825" alt="image" src="https://github.com/user-attachments/assets/9eac3d07-140e-4a88-9556-d1dbdb6a4f1f" />
+
+
+
+as you can see clearly based on it analyse clearlyy
+<img width="1407" height="588" alt="image" src="https://github.com/user-attachments/assets/4f4ee1fe-e81a-43ad-a3fb-d9da4aa64b64" />
+
+
+<img width="1451" height="363" alt="image" src="https://github.com/user-attachments/assets/40a4eb2c-58f0-46e8-9237-d0f833178daf" />
+
+
+<img width="1406" height="751" alt="image" src="https://github.com/user-attachments/assets/ab7194dc-3284-4b87-81a1-1a32e0768509" />
+
+
+
+
+
                   Streamlit
                    Dashboard
